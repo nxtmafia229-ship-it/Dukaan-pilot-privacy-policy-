@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — DukaanPilot</title>
+  <style>
+    :root {
+      --primary: #1a56db;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      color: var(--primary);
+    }
+    .meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+      color: #0f172a;
+    }
+    p, li {
+      font-size: 0.98rem;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Privacy Policy for DukaanPilot</h1>
+    <div class="meta">
+      <div><strong>Effective Date:</strong> December 14, 2026</div>
+      <div><strong>Application ID:</strong> <code>com.n8nsev.dukaanpilot</code></div>
+      <div><strong>Contact Email:</strong> <a href="mailto:[YOUR_SUPPORT_EMAIL]">[YOUR_SUPPORT_EMAIL]</a></div>
+    </div>
+
+    <p>
+      DukaanPilot ("we", "our", or "the app") is an offline-first retail store management, POS billing,
+      inventory, and Khata ledger application. We respect your privacy and are committed to keeping
+      your business data under your control.
+    </p>
+
+    <h2>1. Data Stored Locally on Your Device (No Server Collection)</h2>
+    <p>
+      DukaanPilot works <strong>100% offline</strong> for all core business features. We do <strong>not</strong>
+      collect, upload, store, or transmit your business records to any developer-owned server.
+    </p>
+    <p>
+      All data you enter stays strictly on your device inside an encrypted local database (protected using
+      SQLCipher and Android Keystore) and local app preferences, including:
+    </p>
+    <ul>
+      <li>Shop profile details (store name, owner name, phone number, address, and optional GSTIN/GST settings)</li>
+      <li>Product catalog, pricing tiers, stock quantities, and product images you select</li>
+      <li>Sales bills, invoices, customer orders, and business summary reports</li>
+      <li>Customer Khata (credit/udhaar) ledger records, customer contact details entered by you, and payment history</li>
+      <li>Supplier entries and restock purchase orders</li>
+    </ul>
+    <p>
+      Android cloud Auto Backup (<code>allowBackup</code>) and automatic cloud device transfer are disabled
+      for this app's internal database and preferences.
+    </p>
+
+    <h2>2. App Lock Security</h2>
+    <p>
+      If you enable the optional App Lock PIN, your PIN is stored locally on your device using a salted
+      cryptographic hash (PBKDF2) and never leaves your device.
+    </p>
+
+    <h2>3. User-Initiated Backups, PDFs &amp; Sharing</h2>
+    <ul>
+      <li><strong>Local Backups:</strong> You can manually export or restore <code>.zip</code> or <code>.json</code> backups (with optional AES-256-GCM password encryption) to any folder you choose using the Android system file picker.</li>
+      <li><strong>Invoices &amp; Reports:</strong> You can generate PDF invoices or reports and share them via the Android Sharesheet or WhatsApp. Sharing only happens when initiated by you.</li>
+    </ul>
+
+    <h2>4. App Permissions</h2>
+    <p>DukaanPilot requests only minimal permissions:</p>
+    <ul>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, Android 13+, Optional):</strong> Used solely for local low-stock alerts and your optional daily sales summary reminder.</li>
+      <li><strong>Photos / Media:</strong> Product and supplier images are selected using the zero-permission Android Photo Picker only when you choose to attach an image. The app does not request broad device storage permissions.</li>
+      <li><strong>Internet Access (<code>INTERNET</code>):</strong> Used solely to load advertisements and manage ad consent. Core billing, stock, and Khata features do not require an internet connection.</li>
+    </ul>
+
+    <h2>5. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+    <p>
+      DukaanPilot uses <strong>Google AdMob</strong> and Google's <strong>User Messaging Platform (UMP)</strong>
+      for consent management to display banner and app-open advertisements after the App Lock screen is unlocked.
+    </p>
+    <p>
+      While we do not collect personal business data or use Firebase Analytics, the Google Mobile Ads SDK
+      may automatically collect and process certain technical and usage signals (such as IP address, Advertising ID
+      where permitted, device/OS information, ad interaction events, and performance diagnostics) to serve ads,
+      limit ad frequency, and prevent fraud.
+    </p>
+    <p>
+      Learn more about how Google handles data in its Privacy Policy:
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+    </p>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>
+      Because your business data is stored locally on your device, you remain in full control. You can delete
+      records directly inside the app, clear app storage in your Android system settings, or uninstall the app
+      to permanently delete all local app data (and manually remove any backup files you exported).
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      DukaanPilot is intended for retail merchants and business operations and is not directed at children under
+      the age of 13. We do not knowingly collect personal information from children.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect app updates or legal requirements.
+      Any changes will be published on this page with an updated effective date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have any questions or support requests regarding this Privacy Policy or DukaanPilot, please contact us at:<br />
+      <strong>Email:</strong> <a href="mailto:[nxtmafia229@gmail.com]">[YOUR_SUPPORT_EMAIL]</a>
+    </p>
+
+    <div class="footer">
+      &copy; 2026 DukaanPilot. All rights reserved.
+    </div>
+  </main>
+</body>
+  </html>
